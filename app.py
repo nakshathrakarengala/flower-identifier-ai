@@ -21,11 +21,6 @@ def predict_flower(image):
     # Add batch dimension
     img_array = np.expand_dims(img_array, axis=0)
 
-    # MobileNetV2 preprocessing
-    img_array = tf.keras.applications.mobilenet_v2.preprocess_input(
-        img_array
-    )
-
     # Make prediction
     prediction = model.predict(img_array, verbose=0)[0]
 
