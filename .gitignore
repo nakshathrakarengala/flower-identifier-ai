@@ -1,0 +1,9 @@
+pycache/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+flower_photos/
+.DS_Store
+Thumbs.db
